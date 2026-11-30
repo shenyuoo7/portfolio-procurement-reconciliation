@@ -1,0 +1,2 @@
+$ java portfolio/ReceiptMatch.java
+[Check[line=Line[orderId=PO-100, orderItemSeqId=00001], ordered=10, accepted=7, invoiced=8]]
