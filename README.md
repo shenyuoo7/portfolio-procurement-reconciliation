@@ -16,8 +16,4 @@ java portfolio/ReceiptMatch.java
 
 - [查看核心源码 · ReceiptMatch.java](portfolio/ReceiptMatch.java)
 - [Apache OFBiz 业务实现](applications/order/src/main/java/org/apache/ofbiz/order/order/OrderServices.java)
-- [接口、输入格式与示例](portfolio/README.md)
-
-## 开源组件与许可
-
-Apache OFBiz 提供采购、收货与应付业务。 [Apache OFBiz 固定版本](https://github.com/apache/ofbiz-framework/tree/1a119a757e61598e16471514d9b66196ba1066f6) · [构建文档](README.upstream.md) · [许可说明](LICENSE) · [NOTICE](NOTICE)
+- [接口、输入格式与示例](portfolio/README.md) · [Apache OFBiz 工程文档](README.upstream.md)
