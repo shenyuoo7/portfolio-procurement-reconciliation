@@ -22,12 +22,12 @@ guava = "33.8.0-jre"
 zxing-core = "3.5.4"
 ez-vcard = "0.12.2"
 owasp-java-html-sanitizer = "20261110.1"
-libphonenumber = "9.0.44"
+libphonenumber = "9.0.46"
 icu4j = "79.1"
 jakarta-mail-api = "2.1.5"
 angus-mail = "2.0.5"
 utils-mail-dkim = "3.4.0"
-rome = "2.1.0"
+rome = "2.1.2"
 xstream = "1.4.21"
 twelvemonkeys-imageio-tiff = "3.15.3"
 commons-cli = "1.11.0"
@@ -35,7 +35,7 @@ commons-net = "3.13.0"
 commons-validator = "1.11.0"
 javax-activation = "1.1.1"
 jakarta-transaction-api = "2.0.1"
-zip4j = "2.11.6"
+zip4j = "2.12.0"
 activiti-juel-jakarta = "8.1.0"
 commons-collections4 = "4.6.0"
 commons-csv = "1.14.1"
@@ -47,45 +47,45 @@ httpclient-cache = "4.5.14"
 # Shared by log4j-api, log4j-core, log4j-layout-template-json, log4j-legacy-api, log4j-jul,
 # log4j-slf4j2-impl, log4j-jcl.
 log4j = "2.26.1"
-poi = "6.0.0"
+poi = "6.0.1"
 pdfbox = "3.0.8"
-asciidoctorj = "3.0.1"
-asciidoctorj-pdf = "2.3.27"
+asciidoctorj = "3.1.0"
+asciidoctorj-pdf = "2.3.28"
 # Shared by shiro-crypto-cipher, shiro-crypto-core, shiro-lang.
 shiro = "3.0.2"
 # Shared by sshd-core, sshd-sftp.
-sshd = "2.20.1"
+sshd = "2.21.0"
 # Shared by tika-core, tika-parser-pdf-module.
-tika = "4.2.0"
-cxf-rt-frontend-jaxrs = "4.2.4"
+tika = "4.3.0"
+cxf-rt-frontend-jaxrs = "4.2.5"
 # Remember to change the version number (11 now) in javadoc block if needed. Shared by
 # tomcat-catalina-ha, tomcat-dbcp, tomcat-jasper.
-tomcat = "11.0.29"
+tomcat = "11.0.30"
 # Shared by batik-anim, batik-util, batik-bridge.
 batik = "1.20"
 fop = "2.12"
-groovy-all = "6.0.0"
+groovy-all = "6.0.1"
 # Remember to change the version number in FreeMarkerWorker class when upgrading. See OFBIZ-10019 if >= 2.4
 freemarker = "2.3.35"
 esapi = "2.7.0.0"
 # Shared by spring-test, spring-web.
-spring = "7.1.0"
-jackson-databind = "2.23.0"
+spring = "7.1.1"
+jackson-databind = "2.23.1"
 # Shared by jersey-container-servlet, jersey-hk2, jersey-media-multipart, jersey-media-json-jackson.
 jersey = "4.0.3"
 # Shared by swagger-jaxrs2-core-jakarta, swagger-jaxrs2-servlet-initializer-jakarta, swagger-annotations-jakarta.
 swagger = "2.2.56"
 oro = "2.0.8"
 java-jwt = "4.6.2"
-jwks-rsa = "0.24.2"
+jwks-rsa = "0.24.3"
 jdom2 = "2.0.6.1"
-re2j = "1.8"
+re2j = "1.9"
 xerces-impl = "2.12.2"
-mustangproject-library = "2.26.0"
+mustangproject-library = "2.27.0"
 # Shared by junit-jupiter-api, junit-platform-launcher, junit-jupiter-engine, junit-jupiter-params.
 junit = "6.1.3"
 hamcrest-library = "3.0"
-mockito-core = "5.24.0"
+mockito-core = "5.25.0"
 testcontainers = "2.0.5"
 # Shared by barcode4j-core, barcode4j-fop-ext. Not bundled: no bundle was agreed for this pair.
 barcode4j = "2.1"
@@ -94,9 +94,9 @@ h2 = "2.5.252"
 # Keep the plain CodeNarc version (built for Groovy 5), not a "-groovy-x.y" variant: Dependabot
 # only proposes versions carrying the same suffix as the current one.
 codenarc = "4.0.0"
-checkstyle = "14.4.0"
+checkstyle = "14.5.0"
 # CVE-2024-21742
-apache-mime4j-core = "0.8.15"
+apache-mime4j-core = "0.8.16"
 # CVE-2024-29857, CVE-2024-30171, CVE-2024-30172, CVE-2024-34447. Shared by bcprov-jdk18on, bcpkix-jdk18on, bcutil-jdk18on.
 bcprov-jdk18on = "1.87"
 # CVE-2022-4065
